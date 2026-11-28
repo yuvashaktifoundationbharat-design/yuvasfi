@@ -1,0 +1,23 @@
+{
+  "slug": "your-activity-slug-2026",
+  "title": "Activity title",
+  "program": "health",
+  "date": "2026-01-15",
+  "location": "Village / city, Banaskantha",
+  "summary": "One or two sentences for cards and listings.",
+  "body": [
+    "First paragraph of the full story.",
+    "Second paragraph with outcomes and meaning."
+  ],
+  "quote": "Optional memorable line from the event.",
+  "coverImage": "/assets/activities/your-activity-slug-2026/cover.svg",
+  "gallery": [],
+  "stats": [
+    { "label": "Beneficiaries", "value": "100+" }
+  ],
+  "people": [
+    { "name": "Name", "role": "Role" }
+  ],
+  "featured": false,
+  "tags": ["example"]
+}

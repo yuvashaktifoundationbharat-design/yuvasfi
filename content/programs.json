@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "education",
+    "name": "Akshar Jyot Abhiyan",
+    "shortName": "Education",
+    "tagline": "Lighting young futures through learning, values, and confidence.",
+    "description": "Akshar Jyot Abhiyan provides quality education in a respectful environment for children from economically challenged families. Beyond books, the program nurtures sanskar, guidance, and belief that every child can rise.",
+    "focus": [
+      "Classroom learning with dignity",
+      "Mentorship and guest inspiration visits",
+      "Parent awareness and family engagement"
+    ]
+  },
+  {
+    "slug": "health",
+    "name": "Arogya Sankalp Abhiyan",
+    "shortName": "Health",
+    "tagline": "Free healthcare that reaches the last village.",
+    "description": "Arogya Sankalp Abhiyan organizes free medical camps in rural areas so families can access check-ups, diagnostics, medicines, and doctor consultation without cost. Partner hospitals join us so quality care travels to the community.",
+    "focus": [
+      "Free medical camps in villages",
+      "ECG, sugar tests, and consultation",
+      "Medicine distribution for those in need"
+    ]
+  },
+  {
+    "slug": "environment",
+    "name": "Ek Ped Maa Ke Naam",
+    "shortName": "Environment",
+    "tagline": "Planting is the beginning. Care is the real responsibility.",
+    "description": "Inspired by the national Ek Ped Maa Ke Naam campaign, the foundation plants trees and stays for long-term care—watering, protection, and inspection—so each sapling becomes shade for the next generation.",
+    "focus": [
+      "Large-scale plantation drives",
+      "Ongoing tree care and protection",
+      "Community stewardship of green cover"
+    ]
+  },
+  {
+    "slug": "community",
+    "name": "Community & Festivals",
+    "shortName": "Community",
+    "tagline": "A festival is real when joy reaches every face.",
+    "description": "Through festival gatherings and snehmilan events, the foundation shares dignity, belonging, and celebration with children and families who are often left out of festive cheer.",
+    "focus": [
+      "Festival celebrations with children",
+      "Warm community connection",
+      "Sharing joy beyond formal aid"
+    ]
+  },
+  {
+    "slug": "employment",
+    "name": "Rojgar Pehal",
+    "shortName": "Employment",
+    "tagline": "Skill meets opportunity. Youth become self-reliant.",
+    "description": "Rojgar Pehal connects young people with training, interviews, and job placements across technical and academic backgrounds—so talent finds a path to livelihood and independence.",
+    "focus": [
+      "Job-oriented training",
+      "Transparent interview processes",
+      "Placement across diverse roles"
+    ]
+  }
+]

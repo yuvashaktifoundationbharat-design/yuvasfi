@@ -1,0 +1,58 @@
+[
+  {
+    "slug": "umangbhai-parmar",
+    "name": "Umangbhai Parmar",
+    "role": "Founder and President",
+    "organization": "Yuva Shakti Foundation",
+    "business": "Director, Keshavm Corporate Services and Prayosha Trip, Palanpur",
+    "photo": "/assets/team/umangbhai-parmar.jpg"
+  },
+  {
+    "slug": "mahendrasinh-parmar",
+    "name": "Mahendrasinh Parmar",
+    "role": "Vice President",
+    "organization": "Yuva Shakti Foundation",
+    "business": "Director, Gunatit Surgical",
+    "photo": "/assets/team/mahendrasinh-parmar.jpg"
+  },
+  {
+    "slug": "nirmalbhai-gohil",
+    "name": "Nirmalbhai Gohil",
+    "role": "Secretary",
+    "organization": "JASMIN INFINITE TRADE PVT Ltd",
+    "business": "Owner, Palanpur",
+    "photo": "/assets/team/nirmalbhai-gohil.jpg"
+  },
+  {
+    "slug": "kartikbhai-vaghela",
+    "name": "Kartikbhai Vaghela",
+    "role": "Joint Secretary",
+    "organization": "Yuva Shakti Foundation",
+    "business": "Director, Auxiliary Private Limited",
+    "photo": "/assets/team/kartikbhai-vaghela.jpg"
+  },
+  {
+    "slug": "gunvantbhai-parmar",
+    "name": "Gunvantbhai Parmar",
+    "role": "Treasurer",
+    "organization": "Prayosha Trip Palanpur",
+    "business": "Prayosha Trip, Palanpur",
+    "photo": "/assets/team/gunvantbhai-parmar.jpg"
+  },
+  {
+    "slug": "nikunjbhai-patel",
+    "name": "Nikunjbhai Patel",
+    "role": "National Education Director",
+    "organization": "Yuva Shakti Foundation",
+    "business": "Director, Akshar Academy",
+    "photo": "/assets/team/nikunjbhai-patel.jpg"
+  },
+  {
+    "slug": "vansh-mevada",
+    "name": "Vansh Mevada",
+    "role": "National Youth President",
+    "organization": "Yuva Shakti Foundation",
+    "business": "B.E. Mechanical",
+    "photo": "/assets/team/vansh-mevada.jpg"
+  }
+]

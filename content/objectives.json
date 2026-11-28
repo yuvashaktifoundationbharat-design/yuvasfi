@@ -1,0 +1,96 @@
+[
+  {
+    "slug": "education-skills",
+    "title": "Education & skills",
+    "summary": "Learning pathways for children, youth, and women—from schools to job-ready training.",
+    "items": [
+      "Establish and run balwadis, schools, colleges, training centres, libraries, and hostels across Gujarat",
+      "Partner with governments and development agencies so education reaches every section of society",
+      "Run employment-oriented training: computers, typing, printing, embroidery, sewing, mehendi, and more",
+      "Promote information technology awareness and access",
+      "Work to end child labour and support children’s education and nutrition"
+    ]
+  },
+  {
+    "slug": "healthcare",
+    "title": "Healthcare & relief",
+    "summary": "Medical access in communities, disease awareness, and help when disaster strikes.",
+    "items": [
+      "Provide health services through mobile vans, clinics, hospitals, labs, and health clubs",
+      "Organise voluntary blood and eye donation camps",
+      "Support prevention work for AIDS, cancer, leprosy, polio, and related public health needs",
+      "Set up medical aid and relief during floods, earthquakes, epidemics, and other emergencies"
+    ]
+  },
+  {
+    "slug": "women-children-welfare",
+    "title": "Women, children & dignity",
+    "summary": "Uplift for women, children, elders, and persons with disabilities—with respect and opportunity.",
+    "items": [
+      "Holistic development for women, including widows, abandoned women, and women with disabilities",
+      "Build women’s confidence, physical strength, and self-defence skills",
+      "Support elderly, blind, deaf, and differently-abled people with shelter, training, and dignity",
+      "Campaign against harmful social customs and run guidance centres, including community marriage initiatives"
+    ]
+  },
+  {
+    "slug": "rural-livelihoods",
+    "title": "Rural livelihoods",
+    "summary": "Self-reliance in villages through skills, khadi, cottage industries, and local enterprise.",
+    "items": [
+      "Strengthen self-reliance, collective spirit, and skills among rural communities",
+      "Create supplementary income for unemployed and underemployed rural families",
+      "Promote khadi, gramodyog, and cottage industries—weaving, oil pressing, soap, papad, spices, carpentry, and more",
+      "Participate in state and central village industry schemes",
+      "Focus on tribal area development and economic, physical, and mental uplift of the poor"
+    ]
+  },
+  {
+    "slug": "environment-energy",
+    "title": "Environment & clean energy",
+    "summary": "Greener villages through conservation, renewable energy, cleanliness, and sanitation.",
+    "items": [
+      "Promote solar, wind, water, and biogas energy, including waste-based biogas plants",
+      "Protect ecology, natural beauty, and public cleanliness through Swachhata campaigns",
+      "Conserve energy and work on pollution control",
+      "Build and maintain gardens; support sanitation and toilet projects in rural and urban areas",
+      "Improve land quality and undertake land reclamation where needed"
+    ]
+  },
+  {
+    "slug": "agriculture-water",
+    "title": "Agriculture, water & animals",
+    "summary": "Stronger farms, water security, horticulture, and animal care for rural families.",
+    "items": [
+      "Watershed work, rainwater harvesting, and well recharge to reduce drought impact",
+      "Seed and fertiliser centres, organic farming research, and farmer guidance camps",
+      "Support dairy, poultry, fisheries, and allied farm livelihoods",
+      "Improve animal husbandry, cattle sheds, veterinary units, and animal health",
+      "Develop fruit nurseries, Ayurvedic farms, and forest culture"
+    ]
+  },
+  {
+    "slug": "youth-culture",
+    "title": "Youth, culture & awareness",
+    "summary": "Healthy minds, inspired youth, and living Indian arts and culture.",
+    "items": [
+      "Organise yoga camps, meditation and mental peace workshops, and counselling centres",
+      "Run youth development centres, motivational programmes, youth groups, and adventure camps",
+      "Promote painting, music, drama, dance, literature, fairs, and exhibitions",
+      "Publish magazines and materials useful for social development",
+      "Build awareness for a society free from exploitation and rooted in equality"
+    ]
+  },
+  {
+    "slug": "rights-partnerships",
+    "title": "Rights, cities & partnerships",
+    "summary": "Public interest work with communities, clubs, and government programmes.",
+    "items": [
+      "Stand for human rights and conduct surveys in the public interest",
+      "Take up urban and slum development and municipal improvement work",
+      "Partner with service organisations such as Lions Club and similar bodies",
+      "Implement government-sponsored projects and other public-benefit initiatives",
+      "Collaborate locally and internationally wherever it serves community need"
+    ]
+  }
+]
