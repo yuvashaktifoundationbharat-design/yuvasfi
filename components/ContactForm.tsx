@@ -8,6 +8,8 @@ type Props = {
   mode: Mode;
 };
 
+const FORM_EMAIL = "yuvashaktifoundation.bharat@gmail.com";
+
 const interests = [
   { value: "education", label: "Education (Akshar Jyot)" },
   { value: "health", label: "Health camps" },
@@ -27,46 +29,40 @@ export function ContactForm({ mode }: Props) {
     event.preventDefault();
     const form = event.currentTarget;
     const data = new FormData(form);
-    const accessKey = process.env.NEXT_PUBLIC_WEB3FORMS_KEY;
-
-    if (!accessKey) {
-      setStatus("error");
-      setErrorMessage(
-        "Form key is not configured yet. Add NEXT_PUBLIC_WEB3FORMS_KEY to .env.local (free at web3forms.com).",
-      );
-      return;
-    }
 
     setStatus("loading");
     setErrorMessage("");
 
     const payload = {
-      access_key: accessKey,
-      subject:
-        mode === "volunteer"
-          ? `Volunteer interest — ${String(data.get("name") || "")}`
-          : `Contact message — ${String(data.get("name") || "")}`,
-      from_name: "Yuva Shakti Foundation Website",
       name: data.get("name"),
       email: data.get("email"),
-      phone: data.get("phone"),
-      city: data.get("city"),
+      phone: data.get("phone") || "—",
+      city: data.get("city") || "—",
       interest: data.get("interest"),
       message: data.get("message"),
       form_type: mode,
+      _subject:
+        mode === "volunteer"
+          ? `Volunteer interest — ${String(data.get("name") || "")}`
+          : `Contact message — ${String(data.get("name") || "")}`,
+      _template: "table",
+      _captcha: "false",
     };
 
     try {
-      const response = await fetch("https://api.web3forms.com/submit", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          Accept: "application/json",
+      const response = await fetch(
+        `https://formsubmit.co/ajax/${FORM_EMAIL}`,
+        {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            Accept: "application/json",
+          },
+          body: JSON.stringify(payload),
         },
-        body: JSON.stringify(payload),
-      });
+      );
       const result = (await response.json()) as {
-        success?: boolean;
+        success?: string | boolean;
         message?: string;
       };
       if (!response.ok || !result.success) {

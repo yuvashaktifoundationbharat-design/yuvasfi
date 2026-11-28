@@ -21,9 +21,7 @@ export default function VolunteerPage() {
           <p className="mt-5 text-lg leading-relaxed text-muted">
             Help at medical camps, support classroom visits, join plantation
             care, celebrate with children, or assist employment drives. Share
-            your details—the form emails the foundation team directly. No
-            backend, no paid tools required on your side beyond a free Web3Forms
-            key.
+            your details—the form emails the foundation team directly.
           </p>
           <ul className="mt-6 space-y-2 text-sm text-ink/80">
             <li>• Education & mentorship</li>

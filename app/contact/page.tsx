@@ -19,8 +19,7 @@ export default function ContactPage() {
           </h1>
           <p className="mt-5 text-lg text-muted">
             Questions about programs, partnerships, or volunteering? Send a
-            message and it will arrive in the foundation inbox via free
-            Web3Forms.
+            message and it will arrive in the foundation inbox.
           </p>
           <div className="mt-8 space-y-4 rounded-xl border border-line bg-sand/60 p-5 text-sm">
             <div>
@@ -37,9 +36,12 @@ export default function ContactPage() {
             </div>
             <div>
               <p className="text-xs uppercase tracking-wide text-muted">Email</p>
-              <p className="mt-1 font-medium text-forest">
-                Configured via your Web3Forms inbox
-              </p>
+              <a
+                href="mailto:yuvashaktifoundation.bharat@gmail.com"
+                className="mt-1 block font-medium text-forest hover:text-saffron"
+              >
+                yuvashaktifoundation.bharat@gmail.com
+              </a>
             </div>
           </div>
         </div>

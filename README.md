@@ -1,6 +1,6 @@
 # Yuva Shakti Foundation (India) — Website
 
-English marketing site for Yuva Shakti Foundation. Static Next.js export, content-driven activities, free volunteer/contact forms via Web3Forms.
+English marketing site for Yuva Shakti Foundation. Static Next.js export, content-driven activities, free volunteer/contact forms via FormSubmit.
 
 ## Stack
 
@@ -12,8 +12,6 @@ English marketing site for Yuva Shakti Foundation. Static Next.js export, conten
 
 ```bash
 npm install
-cp .env.example .env.local
-# Add your free Web3Forms key to .env.local
 npm run dev
 ```
 
@@ -21,11 +19,9 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ## Forms (free)
 
-1. Create a free access key at [web3forms.com](https://web3forms.com).
-2. Set `NEXT_PUBLIC_WEB3FORMS_KEY` in `.env.local` (and in Vercel env vars for production).
-3. Volunteer and Contact submissions email your inbox.
+Volunteer and Contact forms email `yuvashaktifoundation.bharat@gmail.com` via [FormSubmit](https://formsubmit.co). No API key or Vercel env vars needed.
 
-Without a key, the form shows a clear setup message instead of failing silently.
+**First-time setup:** After the first form submit, open Gmail for that address and click FormSubmit’s activation/confirmation link. After that, submissions arrive normally.
 
 ## Adding activities later
 
@@ -39,7 +35,7 @@ npm run build
 
 Output is in `out/`.
 
-**Vercel (recommended):** Import the GitHub repo, set `NEXT_PUBLIC_WEB3FORMS_KEY`, deploy on the free hobby plan.
+**Vercel (recommended):** Import the GitHub repo and deploy on the free hobby plan.
 
 **GitHub Pages:** Serve the `out/` folder (enable static export + Actions, or upload `out`).
 
