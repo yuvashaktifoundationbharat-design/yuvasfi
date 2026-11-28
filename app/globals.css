@@ -91,7 +91,8 @@ canvas {
 
 /* No display: here — keep Tailwind hidden/flex utilities in control */
 .btn-primary,
-.btn-secondary {
+.btn-secondary,
+.btn-secondary-on-dark {
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
@@ -129,6 +130,21 @@ canvas {
   border-color: var(--forest);
 }
 
+/* Outline button on dark/hero backgrounds */
+.btn-secondary-on-dark {
+  border: 1.5px solid color-mix(in srgb, var(--cream) 55%, transparent);
+  color: var(--cream);
+  font-weight: 600;
+  padding: 0.85rem 1.25rem;
+  background: transparent;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.btn-secondary-on-dark:hover {
+  background: color-mix(in srgb, var(--cream) 12%, transparent);
+  border-color: var(--cream);
+}
+
 .surface-sand {
   background:
     radial-gradient(1200px 500px at 10% -10%, rgba(217, 119, 6, 0.08), transparent 55%),
@@ -138,9 +154,19 @@ canvas {
 
 .hero-wash {
   background:
-    linear-gradient(115deg, rgba(10, 42, 31, 0.88) 0%, rgba(15, 61, 46, 0.72) 48%, rgba(26, 90, 55, 0.55) 100%),
-    radial-gradient(ellipse at 70% 40%, rgba(217, 119, 6, 0.25), transparent 55%),
-    linear-gradient(160deg, #0a2a1f, #14532d 60%, #1f6b4a);
+    linear-gradient(
+      105deg,
+      rgba(10, 42, 31, 0.9) 0%,
+      rgba(10, 42, 31, 0.72) 38%,
+      rgba(15, 61, 46, 0.38) 62%,
+      rgba(15, 61, 46, 0.22) 100%
+    ),
+    linear-gradient(
+      to top,
+      rgba(10, 42, 31, 0.78) 0%,
+      rgba(10, 42, 31, 0.28) 42%,
+      transparent 68%
+    );
 }
 
 .reveal {

@@ -30,6 +30,25 @@ export default function AboutPage() {
             villages access healthcare, green cover grows with care, festivals
             reach every child, and youth find pathways to livelihood.
           </p>
+          <div className="mt-6">
+            <p className="text-xs uppercase tracking-wide text-muted">
+              Phone / WhatsApp
+            </p>
+            <div className="mt-1 flex flex-col gap-1 sm:flex-row sm:gap-4">
+              <a
+                href="tel:+919499776700"
+                className="font-medium text-forest hover:text-saffron"
+              >
+                9499776700
+              </a>
+              <a
+                href="tel:+919409776777"
+                className="font-medium text-forest hover:text-saffron"
+              >
+                9409776777
+              </a>
+            </div>
+          </div>
         </div>
       </section>
 
